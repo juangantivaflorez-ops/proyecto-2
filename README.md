@@ -1,0 +1,1 @@
+Trata sobre el cuidado de las personas mediante un sistema de medida la cual es el ruffier, este te permite determinar tu estado del sistema cardiorrespiratorio del organismo, esta diseñado para controlar el rendimiento cardiaco durante el esfuerzo fisico y evaluar con eficacia de ese rendimiento.
